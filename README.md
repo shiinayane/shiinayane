@@ -33,10 +33,10 @@ print(Yankai())
 ### Projects
 
 <p align="center">
-  <a href="https://github.com/shiinayane/BiliKit-Mac"><img alt="BiliKit-Mac" src="./profile/pin-BiliKit-Mac.svg" width="49%"></a>
-  <a href="https://github.com/shiinayane/KotobaLab"><img alt="KotobaLab" src="./profile/pin-KotobaLab.svg" width="49%"></a>
-  <a href="https://github.com/shiinayane/LabMate"><img alt="LabMate" src="./profile/pin-LabMate.svg" width="49%"></a>
-  <a href="https://github.com/shiinayane/BiliKit-Web"><img alt="BiliKit-Web" src="./profile/pin-BiliKit-Web.svg" width="49%"></a>
+  <a href="https://github.com/shiinayane/BiliKit-Mac"><img alt="BiliKit-Mac" src="./profile/pin-BiliKit-Mac.svg" width="400"></a>
+  <a href="https://github.com/shiinayane/KotobaLab"><img alt="KotobaLab" src="./profile/pin-KotobaLab.svg" width="400"></a>
+  <a href="https://github.com/shiinayane/LabMate"><img alt="LabMate" src="./profile/pin-LabMate.svg" width="400"></a>
+  <a href="https://github.com/shiinayane/BiliKit-Web"><img alt="BiliKit-Web" src="./profile/pin-BiliKit-Web.svg" width="400"></a>
 </p>
 
 ### More about me
