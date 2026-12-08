@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/banner-dark.svg">
+  <img alt="Yankai Wang" src="./profile/banner-light.svg" width="100%">
+</picture>
+
 ```swift
 struct Yankai: Developer {
     let name = "Yankai Wang"
@@ -27,11 +32,12 @@ print(Yankai())
 
 ### Projects
 
-- [BiliKit-Mac](https://github.com/shiinayane/BiliKit-Mac) - A native macOS video client for Bilibili
-
-- [KotobaLab](https://github.com/shiinayane/KotobaLab) - A Japanese learning app for Apple platforms
-
-- [LabMate](https://github.com/shiinayane/LabMate) - Research on VLA models and human–robot collaboration
+<p align="center">
+  <a href="https://github.com/shiinayane/BiliKit-Mac"><img alt="BiliKit-Mac" src="./profile/pin-BiliKit-Mac.svg" width="49%"></a>
+  <a href="https://github.com/shiinayane/KotobaLab"><img alt="KotobaLab" src="./profile/pin-KotobaLab.svg" width="49%"></a>
+  <a href="https://github.com/shiinayane/LabMate"><img alt="LabMate" src="./profile/pin-LabMate.svg" width="49%"></a>
+  <a href="https://github.com/shiinayane/BiliKit-Web"><img alt="BiliKit-Web" src="./profile/pin-BiliKit-Web.svg" width="49%"></a>
+</p>
 
 ### More about me
 
@@ -39,4 +45,7 @@ print(Yankai())
 
 ---
 
-![Stats](./profile/stats.svg) ![Top Languages](./profile/top-langs.svg)
+<p align="center">
+  <img alt="GitHub Stats" src="./profile/stats.svg">
+  <img alt="Top Languages" src="./profile/top-langs.svg">
+</p>
