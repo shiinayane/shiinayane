@@ -3,6 +3,8 @@
   <img alt="Yankai Wang" src="./profile/banner-light.svg" width="100%">
 </picture>
 
+---
+
 ```swift
 struct Yankai: Developer {
     let name = "Yankai Wang"
