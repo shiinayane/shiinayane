@@ -26,7 +26,7 @@ struct Yankai: Developer {
 print(Yankai())
 ```
 
-[▶ Run this profile on SwiftFiddle](https://swiftfiddle.com/shn4gthacfckbagbppkgmrv32i) · [Website](https://www.shiinayane.com/)
+[▶ Run this profile on SwiftFiddle](https://swiftfiddle.com/4o6rtd57gvftdkjqzbekv7cs4q) · [Website](https://www.shiinayane.com/)
 
 ---
 
