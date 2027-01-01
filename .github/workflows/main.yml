@@ -15,20 +15,22 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      - run: mkdir -p generated
+
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=transparent
-          path: profile/stats.svg
+          path: generated/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=transparent&size_weight=0.5&count_weight=0.5&hide=html,css
-          path: profile/top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=transparent&custom_title=Programming%20Languages&size_weight=0.7&count_weight=0.3&exclude_repo=shiinayane.github.io&hide=html,css
+          path: generated/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate BiliKit-Mac pin card
@@ -36,7 +38,7 @@ jobs:
         with:
           card: pin
           options: username=${{ github.repository_owner }}&repo=BiliKit-Mac&theme=transparent&description_lines_count=3&browser_rendering=true
-          path: profile/pin-BiliKit-Mac.svg
+          path: generated/pin-BiliKit-Mac.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate KotobaLab pin card
@@ -44,7 +46,7 @@ jobs:
         with:
           card: pin
           options: username=${{ github.repository_owner }}&repo=KotobaLab&theme=transparent&description_lines_count=3&browser_rendering=true
-          path: profile/pin-KotobaLab.svg
+          path: generated/pin-KotobaLab.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate LabMate pin card
@@ -52,7 +54,7 @@ jobs:
         with:
           card: pin
           options: username=${{ github.repository_owner }}&repo=LabMate&theme=transparent&description_lines_count=3&browser_rendering=true
-          path: profile/pin-LabMate.svg
+          path: generated/pin-LabMate.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate BiliKit-Web pin card
@@ -60,8 +62,11 @@ jobs:
         with:
           card: pin
           options: username=${{ github.repository_owner }}&repo=BiliKit-Web&theme=transparent&description_lines_count=3&browser_rendering=true
-          path: profile/pin-BiliKit-Web.svg
+          path: generated/pin-BiliKit-Web.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Apply profile card styles
+        run: python3 .github/style_cards.py generated
 
       - name: Commit cards
         run: |

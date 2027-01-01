@@ -1,34 +1,39 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/banner-dark.svg">
-  <img alt="Yankai Wang" src="./profile/banner-light.svg" width="100%">
-</picture>
-
----
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/banner-dark.svg#static">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./profile/banner-light.svg#static">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/banner-dark.svg">
+    <img alt="whoami → shiinayane — どこにいったって、人が繋がっているのよ。" src="./profile/banner-light.svg" width="100%">
+  </picture>
+</p>
 
 ```swift
 struct Yankai: Developer {
-    let name = "Yankai Wang"
-    let location = "Tokyo, Japan"
+  let name = "Yankai Wang"
+  let location = "Tokyo, Japan"
 
-    let education = Education(
-        status: "Master's student",
-        university: "The University of Tokyo",
-        laboratory: "Suzumura Lab"
-    )
+  let education = Education(
+    status: "Master's student",
+    university:
+      "The University of Tokyo",
+    laboratory: "Suzumura Lab"
+  )
 
-    let languages = ["Chinese", "Japanese", "English"]
+  let languages = [
+    "Chinese", "Japanese", "English"
+  ]
 
-    let interests = [
-        "Apple Platform Development",
-        "AI-Native Software Engineering",
-        "Human-Robot Collaboration"
-    ]
+  let interests = [
+    "Apple Platform Development",
+    "Human-Robot Collaboration",
+    "AI-Native Software Engineering"
+  ]
 }
 
 print(Yankai())
 ```
 
-[▶ Run this profile on SwiftFiddle](https://swiftfiddle.com/shn4gthacfckbagbppkgmrv32i)
+[▶ Run this profile on SwiftFiddle](https://swiftfiddle.com/shn4gthacfckbagbppkgmrv32i) · [Website](https://www.shiinayane.com/)
 
 ---
 
@@ -41,13 +46,9 @@ print(Yankai())
   <a href="https://github.com/shiinayane/BiliKit-Web"><img alt="BiliKit-Web" src="./profile/pin-BiliKit-Web.svg" width="400"></a>
 </p>
 
-### More about me
-
-[shiinayane.com](https://www.shiinayane.com/)
-
 ---
 
 <p align="center">
   <img alt="GitHub Stats" src="./profile/stats.svg">
-  <img alt="Top Languages" src="./profile/top-langs.svg">
+  <img alt="Programming Languages" src="./profile/top-langs.svg">
 </p>

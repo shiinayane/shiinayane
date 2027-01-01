@@ -1,247 +1,45 @@
-
-      <svg
-        width="300"
-        height="165"
-        viewBox="0 0 300 165"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-labelledby="descId"
-      >
-        <title id="titleId"></title>
-        <desc id="descId"></desc>
-        <style>
-          .header {
-            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #006AFF;
-            animation: fadeInAnimation 0.8s ease-in-out forwards;
-          }
-          @supports(-moz-appearance: auto) {
-            /* Selector detects Firefox */
-            .header { font-size: 15.5px; }
-          }
-          
-    @keyframes slideInAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: calc(100%-100px);
-      }
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="208" viewBox="0 0 400 208" role="img" aria-labelledby="title" aria-describedby="desc">
+  <title id="title">Programming Languages</title>
+  <desc id="desc">Swift 55.43%, Python 19.87%, TypeScript 8.78%, JavaScript 8.51%, Shell 5.78%, Dart 1.62%</desc>
+  <style>
+    :root { --bg:#fff; --line:#d8dee4; --ink:#1f2328; --body:#424a53; --muted:#59636e; --accent:#d64024; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#161b22; --line:#363d46; --ink:#f0f3f6; --body:#c9d1d9; --muted:#a7afb9; --accent:#ff7a59; }
     }
-    @keyframes growWidthAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: 100%;
-      }
-    }
-    .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #417E87;
-    }
-    @supports(-moz-appearance: auto) {
-      /* Selector detects Firefox */
-      .stat { font-size:12px; }
-    }
-    .bold { font-weight: 700 }
-    .lang-name {
-      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #417E87;
-    }
-    .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
-    }
-    #rect-mask rect{
-      animation: slideInAnimation 1s ease-in-out forwards;
-    }
-    .lang-progress{
-      animation: growWidthAnimation 0.6s ease-in-out forwards;
-    }
-    .progress-background { fill: #ddd; }
-    
-          
-
-          
-      /* Animations */
-      @keyframes scaleInAnimation {
-        from {
-          transform: translate(-5px, 5px) scale(0);
-        }
-        to {
-          transform: translate(-5px, 5px) scale(1);
-        }
-      }
-      @keyframes fadeInAnimation {
-        from {
-          opacity: 0;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-    
-          
-        </style>
-
-        
-        <defs>
-          
-          
-        </defs>
-        
-
-        <rect
-          data-testid="card-bg"
-          class="card-bg"
-          x="0.5"
-          y="0.5"
-          rx="4.5"
-          height="99%"
-          stroke="#e4e2e2"
-          width="299"
-          fill="#ffffff00"
-          stroke-opacity="1"
-        />
-
-        
-      <g
-        data-testid="card-title"
-        transform="translate(25, 35)"
-      >
-        <g transform="translate(0, 0)">
-      <text
-        x="0"
-        y="0"
-        class="header"
-        data-testid="header"
-      >Most Used Languages</text>
-    </g>
-      </g>
-    
-
-        <g
-          data-testid="main-card-body"
-          transform="translate(0, 55)"
-        >
-          
-    <svg data-testid="lang-items" x="25">
-      
-  
-      <mask id="rect-mask">
-          <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
-        </mask>
-        
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="0"
-          y="0"
-          width="107.6"
-          height="8"
-          fill="#F05138"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="107.6"
-          y="0"
-          width="58.83"
-          height="8"
-          fill="#3572A5"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="166.43"
-          y="0"
-          width="32.96"
-          height="8"
-          fill="#f1e05a"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="199.39000000000001"
-          y="0"
-          width="23"
-          height="8"
-          fill="#89e051"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="222.39000000000001"
-          y="0"
-          width="22.65"
-          height="8"
-          fill="#3178c6"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="245.04000000000002"
-          y="0"
-          width="14.96"
-          height="8"
-          fill="#00B4AB"
-        />
-      
-      
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#F05138" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Swift 43.04%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 23.53%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 13.18%
-      </text>
-    </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#89e051" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Shell 9.20%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 9.06%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dart 1.98%
-      </text>
-    </g>
-  </g></g>
-    </g>
-  
-    </svg>
-  
-        </g>
-      </svg>
-    
+    text, div { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill:var(--body); color:var(--body); }
+    .heading { font-size:18px; font-weight:650; fill:var(--ink); }
+    .value { font: 600 13px ui-monospace, Menlo, Consolas, monospace; fill:var(--ink); text-anchor:end; }
+    .meta { font-size:13px; fill:var(--muted); }
+    .icon { fill:none; stroke:var(--accent); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  </style>
+  <rect x=".5" y=".5" width="399" height="203" rx="12" fill="var(--bg)" stroke="var(--line)"/>
+  <path class="icon" transform="translate(21 17) scale(.85)" d="M7 7l-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16"/>
+  <text class="heading" x="51" y="34">Programming Languages</text>
+  <clipPath id="bar"><rect x="21" y="58" width="358" height="11" rx="5.5"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="21.00" y="58" width="198.44" height="11" fill="#F05138"/>
+    <rect x="219.44" y="58" width="71.13" height="11" fill="#3572A5"/>
+    <rect x="290.57" y="58" width="31.43" height="11" fill="#3178c6"/>
+    <rect x="322.01" y="58" width="30.47" height="11" fill="#f1e05a"/>
+    <rect x="352.47" y="58" width="20.69" height="11" fill="#89e051"/>
+    <rect x="373.16" y="58" width="5.84" height="11" fill="#00B4AB"/>
+  </g>
+  <circle cx="26" cy="98" r="5" fill="#F05138"/>
+  <text x="39" y="103">Swift</text>
+  <text x="189" y="103" class="value">55.43%</text>
+  <circle cx="26" cy="134" r="5" fill="#3572A5"/>
+  <text x="39" y="139">Python</text>
+  <text x="189" y="139" class="value">19.87%</text>
+  <circle cx="26" cy="170" r="5" fill="#3178c6"/>
+  <text x="39" y="175">TypeScript</text>
+  <text x="189" y="175" class="value">8.78%</text>
+  <circle cx="216" cy="98" r="5" fill="#f1e05a"/>
+  <text x="229" y="103">JavaScript</text>
+  <text x="379" y="103" class="value">8.51%</text>
+  <circle cx="216" cy="134" r="5" fill="#89e051"/>
+  <text x="229" y="139">Shell</text>
+  <text x="379" y="139" class="value">5.78%</text>
+  <circle cx="216" cy="170" r="5" fill="#00B4AB"/>
+  <text x="229" y="175">Dart</text>
+  <text x="379" y="175" class="value">1.62%</text>
+</svg>
