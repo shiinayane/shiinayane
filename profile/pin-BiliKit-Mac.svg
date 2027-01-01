@@ -24,5 +24,5 @@
   <path transform="translate(349 126)" d="M3 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4v2l5 2 5-2V5a2 2 0 1 0 0-4 2 2 0 0 0 0 4 M8 9v2a2 2 0 1 0 0 4 2 2 0 0 0 0-4" fill="none" stroke="var(--muted)" stroke-width="1.35" stroke-linejoin="round"/>
   <text x="371" y="139" class="meta">6</text>
   <path transform="translate(293 126)" d="M8 1l2.2 4.5 5 .7-3.6 3.5.9 5L8 12.3l-4.5 2.4.9-5L.8 6.2l5-.7z" fill="none" stroke="var(--muted)" stroke-width="1.35" stroke-linejoin="round"/>
-  <text x="315" y="139" class="meta">74</text>
+  <text x="315" y="139" class="meta">75</text>
 </svg>
