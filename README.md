@@ -9,25 +9,18 @@
 
 ```swift
 struct Yankai: Developer {
-  let name = "Yankai Wang"
-  let location = "Tokyo, Japan"
+    let name = "Yankai Wang"
+    let handle = "shiinayane"
+    let location = "Tokyo, Japan"
 
-  let education = Education(
-    status: "Master's student",
-    university:
-      "The University of Tokyo",
-    laboratory: "Suzumura Lab"
-  )
+    let education = Education(status: "Master's student",
+                              university: "The University of Tokyo",
+                              laboratory: "Suzumura Lab")
 
-  let languages = [
-    "Chinese", "Japanese", "English"
-  ]
-
-  let interests = [
-    "Apple Platform Development",
-    "Human-Robot Collaboration",
-    "AI-Native Software Engineering"
-  ]
+    let languages = ["Chinese", "Japanese", "English"]
+    let interests = ["Apple Platform Development",
+                     "Human-Robot Collaboration",
+                     "AI-Native Software Engineering"]
 }
 
 print(Yankai())
