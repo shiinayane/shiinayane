@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="208" viewBox="0 0 400 208" role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">Programming Languages</title>
-  <desc id="desc">Swift 55.43%, Python 19.87%, TypeScript 8.78%, JavaScript 8.51%, Shell 5.78%, Dart 1.62%</desc>
+  <desc id="desc">Swift 55.42%, Python 19.86%, TypeScript 8.78%, JavaScript 8.51%, Shell 5.78%, Astro 1.65%</desc>
   <style>
     :root { --bg:#fff; --line:#d8dee4; --ink:#1f2328; --body:#424a53; --muted:#59636e; --accent:#d64024; }
     @media (prefers-color-scheme: dark) {
@@ -17,19 +17,19 @@
   <text class="heading" x="51" y="34">Programming Languages</text>
   <clipPath id="bar"><rect x="21" y="58" width="358" height="11" rx="5.5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="21.00" y="58" width="198.44" height="11" fill="#F05138"/>
-    <rect x="219.44" y="58" width="71.13" height="11" fill="#3572A5"/>
-    <rect x="290.57" y="58" width="31.43" height="11" fill="#3178c6"/>
-    <rect x="322.01" y="58" width="30.47" height="11" fill="#f1e05a"/>
-    <rect x="352.47" y="58" width="20.69" height="11" fill="#89e051"/>
-    <rect x="373.16" y="58" width="5.84" height="11" fill="#00B4AB"/>
+    <rect x="21.00" y="58" width="198.40" height="11" fill="#F05138"/>
+    <rect x="219.40" y="58" width="71.10" height="11" fill="#3572A5"/>
+    <rect x="290.50" y="58" width="31.43" height="11" fill="#3178c6"/>
+    <rect x="321.93" y="58" width="30.47" height="11" fill="#f1e05a"/>
+    <rect x="352.40" y="58" width="20.69" height="11" fill="#89e051"/>
+    <rect x="373.09" y="58" width="5.91" height="11" fill="#ff5a03"/>
   </g>
   <circle cx="26" cy="98" r="5" fill="#F05138"/>
   <text x="39" y="103">Swift</text>
-  <text x="189" y="103" class="value">55.43%</text>
+  <text x="189" y="103" class="value">55.42%</text>
   <circle cx="26" cy="134" r="5" fill="#3572A5"/>
   <text x="39" y="139">Python</text>
-  <text x="189" y="139" class="value">19.87%</text>
+  <text x="189" y="139" class="value">19.86%</text>
   <circle cx="26" cy="170" r="5" fill="#3178c6"/>
   <text x="39" y="175">TypeScript</text>
   <text x="189" y="175" class="value">8.78%</text>
@@ -39,7 +39,7 @@
   <circle cx="216" cy="134" r="5" fill="#89e051"/>
   <text x="229" y="139">Shell</text>
   <text x="379" y="139" class="value">5.78%</text>
-  <circle cx="216" cy="170" r="5" fill="#00B4AB"/>
-  <text x="229" y="175">Dart</text>
-  <text x="379" y="175" class="value">1.62%</text>
+  <circle cx="216" cy="170" r="5" fill="#ff5a03"/>
+  <text x="229" y="175">Astro</text>
+  <text x="379" y="175" class="value">1.65%</text>
 </svg>
